@@ -1,0 +1,39 @@
+[
+  {
+    "id": "CONF-001",
+    "title": "Role Access Matrix",
+    "content": "Loan Officers can create new risk assessments. Risk Analysts can review and approve assessments. Business Users have read-only access to assessment data and dashboards.",
+    "url": "CONF-001",
+    "space": "Risk Platform",
+    "labels": [
+      "roles",
+      "authorization",
+      "security"
+    ],
+    "category": "Access Control"
+  },
+  {
+    "id": "CONF-002",
+    "title": "Release Notes 1.2.0",
+    "content": "Release 1.2.0 introduces dashboard enhancements, history filters, improved audit logging and optimized risk score calculation. Assessment creation workflow is currently under phased rollout.",
+    "url": "CONF-002",
+    "space": "Release Notes",
+    "labels": [
+      "release",
+      "v1.2"
+    ],
+    "category": "Release"
+  },
+  {
+    "id": "CONF-003",
+    "title": "Risk Assessment Overview",
+    "content": "The Risk Assessment Platform helps financial institutions evaluate customer applications using configurable business rules, AML checks, PEP verification, debt-to-income ratio, credit score analysis and manual review workflows.",
+    "url": "CONF-003",
+    "space": "Business Documentation",
+    "labels": [
+      "overview",
+      "risk"
+    ],
+    "category": "Business"
+  }
+]

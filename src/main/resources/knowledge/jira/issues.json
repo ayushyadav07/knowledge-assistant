@@ -1,0 +1,39 @@
+[
+  {
+    "key": "RISK-184",
+    "summary": "Assessment creation restricted",
+    "description": "Assessment creation must only be available to Loan Officers.",
+    "url": "RISK-184",
+    "labels": [
+      "assessment",
+      "loan",
+      "authorization"
+    ],
+    "module": "Assessment",
+    "release": "1.2.0"
+  },
+  {
+    "key": "RISK-221",
+    "summary": "History Filters",
+    "description": "History page should support search and risk category filters.",
+    "url": "RISK-221",
+    "labels": [
+      "history",
+      "filter"
+    ],
+    "module": "History",
+    "release": "1.2.0"
+  },
+  {
+    "key": "RISK-310",
+    "summary": "Assessment Creation Disabled",
+    "description": "Assessment creation feature is disabled in Release 1.2 because of pending approval workflow.",
+    "url": "RISK-310",
+    "labels": [
+      "assessment",
+      "release"
+    ],
+    "module": "Assessment",
+    "release": "1.2.0"
+  }
+]
