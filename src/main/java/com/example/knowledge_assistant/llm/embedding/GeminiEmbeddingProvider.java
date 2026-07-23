@@ -25,8 +25,7 @@ public class GeminiEmbeddingProvider implements EmbeddingProvider {
                 );
 
         ContentEmbedding embedding = response.embeddings()
-                .orElseThrow(() -> new IllegalStateException("No embeddings returned"))
-                .getFirst();
+                .orElseThrow(() -> new IllegalStateException("No embeddings returned")).get(0);
 
         List<Float> values = embedding.values()
                 .orElseThrow(() -> new IllegalStateException("No embedding values returned"));
