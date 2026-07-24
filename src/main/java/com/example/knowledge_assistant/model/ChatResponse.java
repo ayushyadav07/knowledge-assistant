@@ -18,4 +18,6 @@ public class ChatResponse {
     private List<ReferenceResponse> references;
 
     private List<String> suggestedQuestions;
+
+    private String technicalInsight;
 }

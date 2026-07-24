@@ -30,13 +30,16 @@ public class RetrievalService {
 
         for (KnowledgeConnector connector : connectors) {
 
-            if (sources.contains(connector.getType())) {
-
-                documents.addAll(
-                        connector.retrieve(context)
-                );
-
+            if (!sources.contains(connector.getType())) {
+                continue;
             }
+
+            if (connector.getType() == KnowledgeSourceType.TECHNICAL_REFERENCE
+                    && !context.isTechnicalReferences()) {
+                continue;
+            }
+
+            documents.addAll(connector.retrieve(context));
 
         }
 

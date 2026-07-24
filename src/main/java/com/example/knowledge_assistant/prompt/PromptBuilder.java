@@ -1,6 +1,7 @@
 package com.example.knowledge_assistant.prompt;
 
 import com.example.knowledge_assistant.knowledge.KnowledgeContext;
+import com.example.knowledge_assistant.knowledge.KnowledgeSourceType;
 import com.example.knowledge_assistant.knowledge.model.KnowledgeDocument;
 import org.springframework.stereotype.Component;
 
@@ -38,13 +39,32 @@ Knowledge Base
 
 """);
 
+        prompt.append("""
+Business Knowledge
+------------------
+
+""");
+        boolean technicalAdded = false;
         for (KnowledgeDocument document : documents) {
 
-            prompt.append("---------------------------------\n");
+            if (document.getSource() == KnowledgeSourceType.TECHNICAL_REFERENCE) {
+                continue;
+            }
 
-            prompt.append("Source : ")
-                    .append(document.getSource())
-                    .append("\n");
+            if (!technicalAdded) {
+
+                prompt.append("""
+
+Technical Implementation
+------------------------
+
+""");
+
+                technicalAdded = true;
+
+            }
+
+            prompt.append("---------------------------------\n");
 
             prompt.append("Title : ")
                     .append(document.getTitle())

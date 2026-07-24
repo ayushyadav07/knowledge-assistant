@@ -11,5 +11,8 @@ public enum KnowledgeSourceType {
 
     FRONTEND,
 
-    DATABASE
+    DATABASE,
+
+    TECHNICAL_REFERENCE
+
 }

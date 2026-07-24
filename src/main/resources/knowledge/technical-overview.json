@@ -1,0 +1,16 @@
+[
+  {
+    "id": "TECH-001",
+    "title": "Assessment Creation Internal Flow",
+    "source": "TECHNICAL_REFERENCE",
+    "reference": "AssessmentService.java",
+    "content": "Assessment creation follows the flow: Angular UI → POST /assessment → AssessmentController → AssessmentService → BorrowerValidator → RiskScoreCalculator → ApprovalWorkflowValidator → AssessmentRepository. FeatureFlagService validates whether assessment creation is enabled before persistence."
+  },
+  {
+    "id": "TECH-002",
+    "title": "Risk Score Calculation",
+    "source": "TECHNICAL_REFERENCE",
+    "reference": "RiskScoreCalculator.java",
+    "content": "RiskScoreCalculator computes the final score using DebtRatioRule, AMLRule, CreditScoreRule and IncomeVerificationRule before aggregating the final risk score."
+  }
+]
